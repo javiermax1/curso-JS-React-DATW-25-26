@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Día 1 con JavaScript</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="text/javascript"></script>
+  </head>
+  <body style="background-color: #d6d6d6">
+    <h1>Día 1 con JavaScript</h1>
+
+    <label for="nombre">Nombre:</label>
+    <button
+      type="button"
+      onclick="alert('El resultado es: ' + (parseInt(document.getElementById('nombre').value) + parseInt(document.getElementById('curso').value) + ')')"
+    >
+      Click me to display the result.
+    </button>
+    <input type="text" id="nombre" name="nombre" /><br />
+    <label for="curso">Curso:</label>
+    <input type="text" id="curso" name="curso" /><br />
+    <label for="dni">DNI:</label>
+    <input type="text" id="dni" name="dni" />
+    <button
+      type="button"
+      onclick="alert('Mi nombre es ' + document.getElementById('nombre').value + ' y estoy en el curso ' + document.getElementById('curso').value + '.')"
+    >
+      Click me to display your name and course.
+    </button>
+
+    <h2 onclick="alert('¡¡Pulsado!!')">Título de primer segundo H1</h2>
+
+    <!-- H1 con texto y al pulsar lanza alert con texto: me han pulsado -->
+    <h2 onclick="alert('me han pulsado')">Esto es un título</h2>
+
+    <!-- p con texto y al pulsar lanza alert con texto: me han pulsado -->
+    <p onclick="alert('me han pulsado')">Esto es un párrafo</p>
+
+    <!-- quiero un botón que me diga la hora -->
+    <button type="button" onclick="alert('me han pulsado')">
+      Click me to display Date and Time.
+    </button>
+
+    <button
+      type="button"
+      onclick="document.getElementById('demo').innerHTML = Date()"
+    >
+      Click me to display Date and Time.
+    </button>
+
+
+
+
+ </body>
+</html>

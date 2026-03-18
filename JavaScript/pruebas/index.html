@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pruebas de JavaScript</title>
+  </head>
+
+  <body style="background-color: beige">
+    <h1 style="display: inline-block">Dato del alumno</h1>
+    <p>Rellena los datos y dale al botón de enviar</p>
+
+    <form action="" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" name="nombre" id="nombre" required /><br />
+      <label for="edad">Edad:</label>
+      <input type="number" name="edad" id="edad" required /><br />
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- <script>
+      function enviar() {
+        let nombre = document.getElementById('nombre').value
+        let edad = document.getElementById('edad').value
+        alert(`Nombre: ${nombre}, Edad: ${edad}`)
+      }
+    </script> -->
+
+    <!-- <script>
+      function enviar() {
+        let nombre = document.querySelector('#nombre').value
+        let edad = document.querySelector('#edad').value
+        alert(`Nombre: ${nombre}, Edad: ${edad}`)
+      }
+    </script> -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
